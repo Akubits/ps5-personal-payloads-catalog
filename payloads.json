@@ -2,19 +2,6 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "tsuramatsu1-apr-emu-updater",
-      "name": "apr-emu-updater",
-      "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
-      "filename": "apr_emu_updater_v2.0.6.elf",
-      "version": "2.0.6",
-      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf",
-      "author": "tsuramatsu1",
-      "source": "https://github.com/tsuramatsu1/apr-emu-updater",
-      "last_update": "2026-08-29",
-      "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
-      "details_url": "https://raw.githubusercontent.com/tsuramatsu1/apr-emu-updater/main/README.md"
-    },
-    {
       "id": "felipemelchior-driftcheck5",
       "name": "driftcheck5",
       "description": "Controller tester for jailbroken PS5",
@@ -26,19 +13,6 @@
       "last_update": "2026-10-10",
       "checksum": "99f14fd628d0be27e981cc45781ef067c6ae8e640706e4c2cc273edf87de01fb",
       "details_url": "https://raw.githubusercontent.com/felipemelchior/driftcheck5/main/README.md"
-    },
-    {
-      "id": "stonedmodder-prospero-menu",
-      "name": "Prospero-Menu",
-      "description": "Community expandable overlay system for homebrewed PS5",
-      "filename": "ProsperoMenu.elf",
-      "version": "1.1.0",
-      "url": "https://github.com/StonedModder/Prospero-Menu/releases/download/v1.1.0/ProsperoMenu.elf",
-      "author": "StonedModder",
-      "source": "https://github.com/StonedModder/Prospero-Menu",
-      "last_update": "2026-10-17",
-      "checksum": "1164262193931eb99cb61cd8e6414db9ff2d2cee93c74f523c5ebafae933c43e",
-      "details_url": "https://raw.githubusercontent.com/StonedModder/Prospero-Menu/main/README.md"
     },
     {
       "id": "notmaj0r-prosperomgr",
