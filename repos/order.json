@@ -1,15 +1,7 @@
 {
   "order": [
     {
-      "repo": "phantomptr/ps5upload",
-      "added": "2026-12-04T16:28:17Z"
-    },
-    {
-      "repo": "drakmor/ShadowMountPlus",
-      "added": "2026-12-04T16:28:17Z"
-    },
-    {
-      "repo": "itsPLK/ps5-payload-manager",
+      "repo": "itsPLK/ps5-webkit-autoloader",
       "added": "2026-12-04T16:28:17Z"
     },
     {
@@ -17,15 +9,23 @@
       "added": "2026-12-04T16:28:17Z"
     },
     {
-      "repo": "itsPLK/ps5-webkit-autoloader",
+      "repo": "itsPLK/ps5-payload-manager",
       "added": "2026-12-04T16:28:17Z"
     },
     {
-      "repo": "Swordpdf/PS5SX2",
+      "repo": "drakmor/ShadowMountPlus",
+      "added": "2026-12-04T16:28:17Z"
+    },
+    {
+      "repo": "phantomptr/ps5upload",
       "added": "2026-12-04T16:28:17Z"
     },
     {
       "repo": "darkxex/SwanStationPS5",
+      "added": "2026-12-04T16:28:17Z"
+    },
+    {
+      "repo": "Swordpdf/PS5SX2",
       "added": "2026-12-04T16:28:17Z"
     }
   ]
