@@ -5,16 +5,24 @@
       "added": "2026-12-04T16:28:17Z"
     },
     {
-      "repo": "drakmor/nanoDNS",
-      "added": "2026-12-04T16:28:17Z"
-    },
-    {
       "repo": "itsPLK/ps5-payload-manager",
       "added": "2026-12-04T16:28:17Z"
     },
     {
+      "repo": "EchoStretch/kstuff-ng",
+      "added": "2026-12-05T00:28:01Z"
+    },
+    {
       "repo": "drakmor/ShadowMountPlus",
       "added": "2026-12-04T16:28:17Z"
+    },
+    {
+      "repo": "drakmor/nanoDNS",
+      "added": "2026-12-04T16:28:17Z"
+    },
+    {
+      "repo": "ps5-payload-dev/ftpsrv",
+      "added": "2026-12-05T00:28:01Z"
     },
     {
       "repo": "phantomptr/ps5upload",
@@ -27,14 +35,6 @@
     {
       "repo": "Swordpdf/PS5SX2",
       "added": "2026-12-04T16:28:17Z"
-    },
-    {
-      "repo": "EchoStretch/kstuff-ng",
-      "added": "2026-12-05T00:28:01Z"
-    },
-    {
-      "repo": "ps5-payload-dev/ftpsrv",
-      "added": "2026-12-05T00:28:01Z"
     }
   ]
 }
