@@ -1,0 +1,1 @@
+https://github.com/ps5-payload-dev/ftpsrv#ftpsrv-ps5-install.elf,ftpsrv-ps5.elf
