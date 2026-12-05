@@ -15,19 +15,6 @@
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-webkit-autoloader/main/README.md"
     },
     {
-      "id": "drakmor-nanodns-nanodns",
-      "name": "nanodns",
-      "description": "Playstation 4/5 DNS proxy server",
-      "filename": "nanodns.elf",
-      "version": "0.4",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-      "author": "drakmor",
-      "source": "https://github.com/drakmor/nanoDNS",
-      "last_update": "2026-08-04",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-      "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/main/README.md"
-    },
-    {
       "id": "itsplk-ps5-payload-manager",
       "name": "ps5-payload-manager",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
@@ -41,6 +28,18 @@
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/README.md"
     },
     {
+      "id": "echostretch-kstuff-ng",
+      "name": "kstuff-ng",
+      "description": "",
+      "filename": "kstuff.elf",
+      "version": "1.04",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "last_update": "2026-12-04",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
+    },
+    {
       "id": "drakmor-shadowmountplus",
       "name": "ShadowMountPlus",
       "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
@@ -52,6 +51,45 @@
       "last_update": "2026-11-08",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/README.md"
+    },
+    {
+      "id": "drakmor-nanodns-nanodns",
+      "name": "nanodns",
+      "description": "Playstation 4/5 DNS proxy server",
+      "filename": "nanodns.elf",
+      "version": "0.4",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/nanoDNS",
+      "last_update": "2026-08-04",
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/main/README.md"
+    },
+    {
+      "id": "ps5-payload-dev-ftpsrv-ftpsrv-ps5-install",
+      "name": "ftpsrv-ps5-install",
+      "description": "An FTP server for jailbroken PS4s and PS5s",
+      "filename": "ftpsrv-ps5-install.elf",
+      "version": "0.22",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5-install.elf",
+      "author": "ps5-payload-dev",
+      "source": "https://github.com/ps5-payload-dev/ftpsrv",
+      "last_update": "2026-11-08",
+      "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
+      "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/README.md"
+    },
+    {
+      "id": "ps5-payload-dev-ftpsrv-ftpsrv-ps5",
+      "name": "ftpsrv-ps5",
+      "description": "An FTP server for jailbroken PS4s and PS5s",
+      "filename": "ftpsrv-ps5.elf",
+      "version": "0.22",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "author": "ps5-payload-dev",
+      "source": "https://github.com/ps5-payload-dev/ftpsrv",
+      "last_update": "2026-11-08",
+      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
+      "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/README.md"
     },
     {
       "id": "phantomptr-ps5upload",
@@ -104,44 +142,6 @@
       "last_update": "2026-11-29",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "details_url": "https://raw.githubusercontent.com/Swordpdf/PS5SX2/main/README.md"
-    },
-    {
-      "id": "echostretch-kstuff-ng",
-      "name": "kstuff-ng",
-      "description": "",
-      "filename": "kstuff.elf",
-      "version": "1.04",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "author": "EchoStretch",
-      "source": "https://github.com/EchoStretch/kstuff-ng",
-      "last_update": "2026-12-04",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
-    },
-    {
-      "id": "ps5-payload-dev-ftpsrv-ftpsrv-ps5-install",
-      "name": "ftpsrv-ps5-install",
-      "description": "An FTP server for jailbroken PS4s and PS5s",
-      "filename": "ftpsrv-ps5-install.elf",
-      "version": "0.22",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5-install.elf",
-      "author": "ps5-payload-dev",
-      "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "last_update": "2026-11-08",
-      "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
-      "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/README.md"
-    },
-    {
-      "id": "ps5-payload-dev-ftpsrv-ftpsrv-ps5",
-      "name": "ftpsrv-ps5",
-      "description": "An FTP server for jailbroken PS4s and PS5s",
-      "filename": "ftpsrv-ps5.elf",
-      "version": "0.22",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
-      "author": "ps5-payload-dev",
-      "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "last_update": "2026-11-08",
-      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
-      "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/README.md"
     }
   ]
 }
