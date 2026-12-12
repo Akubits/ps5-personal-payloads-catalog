@@ -37,7 +37,8 @@
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "last_update": "2026-12-04",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/main/README.md"
     },
     {
       "id": "drakmor-shadowmountplus",
@@ -95,13 +96,13 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.1.30.elf",
-      "version": "13.1.30",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/ps5upload-13.1.30.elf",
+      "filename": "ps5upload-13.1.33.elf",
+      "version": "13.1.33",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.33/ps5upload-13.1.33.elf",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-11",
-      "checksum": "5d2c72b9836bdceb65e86429e10a50d2b416b1f2d1fb65ae54cc04dd2451dc41",
+      "last_update": "2026-12-12",
+      "checksum": "b778bf6194233ee8ea2e1d6721023d4ae87ac339824940d7e01338a775f5d87f",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md"
     },
     {
