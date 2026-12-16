@@ -71,12 +71,12 @@
       "name": "ftpsrv-ps5-install",
       "description": "An FTP server for jailbroken PS4s and PS5s",
       "filename": "ftpsrv-ps5-install.elf",
-      "version": "0.22",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5-install.elf",
+      "version": "0.23",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5-install.elf",
       "author": "ps5-payload-dev",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "last_update": "2026-11-08",
-      "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
+      "last_update": "2026-12-16",
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888",
       "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/README.md"
     },
     {
@@ -84,12 +84,12 @@
       "name": "ftpsrv-ps5",
       "description": "An FTP server for jailbroken PS4s and PS5s",
       "filename": "ftpsrv-ps5.elf",
-      "version": "0.22",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "version": "0.23",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
       "author": "ps5-payload-dev",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "last_update": "2026-11-08",
-      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
+      "last_update": "2026-12-16",
+      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
       "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/ftpsrv/master/README.md"
     },
     {
